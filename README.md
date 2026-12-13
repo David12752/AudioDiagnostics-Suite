@@ -26,7 +26,7 @@ Cross-Platform & Cross-DAW: Built with JUCE for maximum compatibility with VST3,
 
 Pluggable IPC: Uses a robust inter-plugin communication transport system designed to handle the constraints of sandboxed hosts like Logic Pro and Pro Tools.
 
-Open Source: Licensed under GPLv3. We believe in transparency and community-driven development.
+Open Source: Licensed under the GNU AGPL-3.0 (see LICENSE). We believe in transparency and community-driven development.
 
 Why AudioDiagnostics?
 Most engineers rely on subjective guessing when it comes to gain staging and channel health. Our goal is to provide quantifiable, actionable data that helps you make informed decisions, ensuring your digital signal chain remains as clean and precise as the analog world.
